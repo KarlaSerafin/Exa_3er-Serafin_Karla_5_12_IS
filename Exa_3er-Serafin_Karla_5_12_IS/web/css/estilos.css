@@ -1,0 +1,71 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 5/12/2025, 07:58:51 AM
+    Author     : karly
+*/
+/* estilos.css */
+body {
+    background: #f5f5f5;
+}
+
+.card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.card img {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    height: 250px;
+    object-fit: cover;
+}
+
+.btn {
+    border-radius: 25px;
+}
+
+.btn-primary {
+    background-color: #7A0026 !important;
+    border-color: #7A0026 !important;
+}
+
+.btn-primary:hover {
+    background-color: #5A001C !important;
+    border-color: #5A001C !important;
+}
+.btn-secondary {
+    background-color: #B33A5A !important;
+    border-color: #B33A5A !important;
+}
+
+.btn-secondary:hover {
+    background-color: #7A0026 !important;
+    border-color: #7A0026 !important;
+}
+.badge-vino {
+    background-color: #7A0026 !important;
+    color: #fff !important;
+}
+.card {
+    border-radius: 15px;
+    border: 1px solid #7A0026;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0px 5px 12px rgba(122,0,38,0.3);
+}
+:root {
+    --bs-primary: #7A0026 !important;
+    --bs-primary-rgb: 122, 0, 38 !important;
+}
+
